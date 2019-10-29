@@ -1,4 +1,4 @@
-Before we get started, I recommend starting with the [Vivi boilderplate](https://github.com/CassandraSpruit/Vivi-Boilerplate)Vivi boilerplate. Even if you're planning on adapting Vivi to an existing project or doing something custom, reverse engineering boilerplate code is one of the quickest ways to learning a new framework.
+Before we get started, I recommend starting with the [Vivi boilerplate](https://github.com/CassandraSpruit/Vivi-Boilerplate). Even if you're planning on adapting Vivi to an existing project or doing something custom, reverse engineering boilerplate code is one of the quickest ways to learning a new framework.
 
 # Requirements
 ## [webpack](https://webpack.js.org/)
