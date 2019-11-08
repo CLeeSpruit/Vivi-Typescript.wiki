@@ -34,8 +34,8 @@ export class HiViviComponent extends Component {
 * element: HTMLElement - contains the HTML element for this component. Use this to query child elements. **Populated right before the load() hook**
 * node: Node - contains the HTML node for this component. This is populated on creation of the component.
 * parent: Node - contains the HTML node of the parent of this component. **Populated right before the load() hook**
-* isLoaded: boolean - defaults to false until the load() hook is run
-* isVisible: boolean - defaults to false until the load() hook is run
+* isLoaded: boolean - defaults to false until the load() hook is run (Deprecated in v3)
+* isVisible: boolean - defaults to false until the load() hook is run (Deprecated in v3)
 * recipe: Array<ComponentIngredient> - contains a list of child components referenced in the template
 * listeners: Array<Listener | ApplicationListener> - contains a list of events that are removed in the destroy() hook
 * data: Object - contains any properties provided from any parent components or declared on creation that will be used in the template. It's not required to define this, but it's good practice to keep properties straight.
