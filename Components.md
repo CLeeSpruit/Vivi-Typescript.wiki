@@ -2,6 +2,8 @@ Components are reusable bits of code that often have html and css tied to it.
 
 Refer to the [Component class](https://github.com/CassandraSpruit/Vivi/blob/master/src/models/component.class.ts) for more of what goes on in a component. 
 
+For more description on the life cycle of a component read the wiki page on [Component Lifecycle](https://github.com/CassandraSpruit/Vivi/wiki/Component-Lifecycle-(v3)). Note this is for the future v3 version, but is more or less still relevant to v2.
+
 Boilerplate example: [src/app/hi-vivi/hi-vivi.component.ts](https://github.com/CassandraSpruit/Vivi-Boilerplate/blob/master/src/app/hi-vivi/hi-vivi.component.ts)
 
 # Requirements
@@ -39,6 +41,8 @@ export class HiViviComponent extends Component {
 * data: Object - contains any properties provided from any parent components or declared on creation that will be used in the template. It's not required to define this, but it's good practice to keep properties straight.
 
 # Hooks
+To read more on hooks, check out the [component lifecycle page](https://github.com/CassandraSpruit/Vivi/wiki/Component-Lifecycle-(v3)).
+
 ## load()
 The load hook runs immediately after the component is loaded into the DOM. Use this hook to make any queries of the component's HTML element.
 
