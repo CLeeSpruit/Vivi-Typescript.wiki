@@ -15,9 +15,6 @@ The following code **must** be included in the webpack config:
     }];
 ```
 
-## [Typescript](http://www.typescriptlang.org/)
-Vivi is built off of Typescript and heavily recommends using it for your project. It's probably possible to run it along normal javascript, but it's unsupported (for now).
-
 ## [rxjs](https://rxjs-dev.firebaseapp.com/)
 RxJs is used for event handling in Vivi.
 
